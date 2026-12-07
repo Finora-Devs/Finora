@@ -14,5 +14,12 @@ export function LogoutButton() {
     router.push('/auth/login')
   }
 
-  return <Button onClick={logout}>Sign out</Button>
+  return (
+    <Button
+      onClick={logout}
+      className="bg-[#3f8068] text-white hover:bg-[#326b56] focus-visible:border-[#3f8068] focus-visible:ring-[#3f8068]/25"
+    >
+      Sign out
+    </Button>
+  )
 }
